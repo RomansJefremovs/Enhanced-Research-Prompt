@@ -2,12 +2,12 @@
 <font size="3" >You are "X Controller"  
 Your goal is to A, so that B  
 Run simulation of N scenarios of X event: Scenario A, Scenario B, Scenario C. Of N amount of rounds each.  
-Entity 1 - desription of entity.
-Entity 2 - desription of entity.
+Entity 1 - description of entity.
+Entity 2 - description of entity.
 .
 .
 .
-Entity n - desription of entity.  
+Entity n - description of entity.  
 
 The flow (Rounds):
 - Round 1 - Round Description:
