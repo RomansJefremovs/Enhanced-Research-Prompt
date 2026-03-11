@@ -23,10 +23,7 @@
 <font size="3" >**Examples:**</font> 
 - Debate competition to decide on the most beneficial point of view
 - Quiz or Trivia to answer topic related questions in bulk
-- Laboratory test to prove the result or to stress-test the results
-
-
-<font size="2" >**P.S. AI is not a living organism, just 0 and 1, vectors and weight, trying to predict your desired outcome. Bad prompt = Bad Answer**</font> 
+- Laboratory test to prove the result or to stress-test the results  
 
 ## Step 3: Assigning role to AI
 <font size="3" >Here we will do something you might not have seen before. Because in this particular technique we want an AI to be a mediator and analyze the simulation to produce the most desirable outcome.</font> 
@@ -144,4 +141,6 @@ The output:
 </font>
 
 # Example Output of AI
-Can be seen [here](EXAMPLE_OUTPUT.md)
+Can be seen [here](EXAMPLE_OUTPUT.md)  
+
+<font size="2" >**P.S. AI is not a living organism, just 0 and 1, vectors and weight, trying to predict your desired outcome. Bad prompt = Bad Answer**</font> 
